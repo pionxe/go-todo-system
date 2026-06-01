@@ -1,0 +1,21 @@
+# configs/config.example.yaml
+
+# 服务器基础配置
+server:
+  # 监听的端口
+  prot: ":8080"
+  # 运行环境：development（开发环境），testing（测试环境），production（生产环境）
+  env: "development"
+
+# ---------------------------------------------------------
+# ⚠️ 注意事项:
+# 1. 这是一个示例文件，切勿在此填写真实的数据库密码或 Secret Key！
+# 2. 本地开发时，请将此文件复制为 config.yaml 并修改为你需要的配置。
+# 3. config.yaml 应该被加入到 .gitignore 中，严禁提交到代码仓库。
+# ---------------------------------------------------------
+
+# 数据库配置 (预留，当前暂不需要接入)
+# database:
+#   host: "127.0.0.1"
+#   user: "your_username"
+#   password: "your_password" # 强烈警告：绝对不要在示例文件写明文密码！
